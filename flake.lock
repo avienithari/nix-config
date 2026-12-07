@@ -142,11 +142,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1791793542,
-        "narHash": "sha256-Nlvu7IaGXQ+0oRgtQsy35YSWmWLiEWDpSk+yFcdmSjg=",
+        "lastModified": 1796681071,
+        "narHash": "sha256-P8l+IwirZAEJ/6oN7TEUNhYc0mQgZ1GQ6irbHofLJ48=",
         "ref": "refs/heads/master",
-        "rev": "5b9511c7bce7c289566c9703779d9a9247433873",
-        "revCount": 72,
+        "rev": "621291af5f628236a0990e97a05e885348b4da5d",
+        "revCount": 73,
         "type": "git",
         "url": "file:///home/avien/nix-secrets"
       },
